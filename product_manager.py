@@ -17,9 +17,9 @@ class ProductManager:
         for product in self.products:
             total += product.price * product.quantity
         return total
-    
-     def remove_product(self, name):
-            for product in self.products:
+
+    def remove_product(self, name):
+        for product in self.products:
             if product.name == name:
                 self.products.remove(product)
                 print("Product removed")

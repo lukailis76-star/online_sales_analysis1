@@ -1,5 +1,3 @@
-from cart import Cart
-
 class Cart:
     
     def __init__(self):
@@ -17,14 +15,3 @@ class Cart:
         for product in self.cart_items:
             total += product.price
         return total
-    
-    cart = Cart()
-
-cart.add_to_cart(p1)
-cart.add_to_cart(p2)
-cart.add_to_cart(p3)
-
-print("\nCart items:")
-cart.show_cart()
-
-print("Total to pay:", cart.total_price())
